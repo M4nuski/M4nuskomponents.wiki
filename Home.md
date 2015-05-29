@@ -2,7 +2,7 @@
 
 The M4nuskomponents are a bunch of tweaked controls and components.
 
-The usable components themselves are in the ClassLibrary section. You can add a reference to the .dll or library in your project and all the components will then show up in the >M4nuscomponents section of the Toolbox.
+The usable components themselves are in the ClassLibrary section. You can add a reference to the .dll or library in your project and all the components will then show up in the >M4nuskomponents section of the Toolbox.
 
 The solution also include a demo application to show/test each of them.
 
@@ -26,7 +26,7 @@ Component for simple UI feedback.
 
 Call the component with default (designer-time) or on-the-fly values to flash/fade the background color of any Control-class component.
 
-Useful to give feedback on the result of a button-click or is some TextBox is not filled.
+Useful to give feedback on the result of a button-click or if some TextBox is not filled.
 ```
 private void ColorSelectButton_Click(object sender, EventArgs e)
 {
